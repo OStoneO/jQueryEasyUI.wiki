@@ -46,14 +46,14 @@ Override defaults with $.fn.form.defaults.
 == Properties ==
 {|
 |+ 
-! Name !! Type !! Description !! Default 
+!! Name !! Type !! Description !! Default 
 |-
 | url || string || The form action URL to submit. || null
 |}
 == Events ==
 {|
 |+ 
-! Name !! Parameters !! Description
+!! Name !! Parameters !! Description
 |-
 | onSubmit || none|| Fires before submit, return false to prevent submit action. 
 |-
@@ -62,7 +62,7 @@ Override defaults with $.fn.form.defaults.
 == Methods ==
 {|
 |+
-! Name !! Parameter !! Description
+!! Name !! Parameter !! Description
 |-
 | submit || options || The submit options, contains {url,onSubmit,success}. 
 |-

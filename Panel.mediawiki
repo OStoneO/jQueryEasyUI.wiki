@@ -1,20 +1,22 @@
+*'''easyui panel 插件'''
+
 = Usage =
 == Markup ==
 The markup can contain panel's attribute
-{{{
+<pre>
 <div id="p" title="My Panel" collapsible="true" style="padding:10px;">
   Panel Content
 </div>
-}}}
+</pre>
 
 == jQuery ==
 To create panel from markup
-{{{
+<pre>
 $('#p').panel(options)
-}}}
+</pre>
 
 To create panel with custom tools
-{{{
+<pre>
 $('#p').panel({
   title: 'My Panel',
   tools: [{
@@ -25,15 +27,15 @@ $('#p').panel({
     handler:function(){alert('save')}
   }]
 });
-}}}
+</pre>
 
 To invoke a panel method
-{{{
+<pre>
 $('#p').panel('move',{
   left:100,
   top:100
 });
-}}}
+</pre>
 
 = Options =
 Override defaults with $.fn.panel.defaults

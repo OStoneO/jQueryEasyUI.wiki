@@ -1,3 +1,5 @@
+*'''easyui menu 插件'''
+
 = Usage =
 
 == Markup ==

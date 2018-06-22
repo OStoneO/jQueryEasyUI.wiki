@@ -3,9 +3,10 @@
 *'''labels Featured '''
 
 = Usage =
-<code>$('#dd').draggable();</code>
-
-<code>$('#dd').draggable({handle:'#title'});</code>
+<pre>
+$('#dd').draggable();
+$('#dd').draggable({handle:'#title'});
+</pre>
 
 = Options =
 

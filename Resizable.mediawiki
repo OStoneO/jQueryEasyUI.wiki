@@ -1,8 +1,9 @@
-#summary Enable any DOM element to be resizable
-#labels Featured
+*'''summary Enable any DOM element to be resizable'''
+
+*'''labels Featured'''
 
 = Usage =
-{{{
+<pre>
 $('#rd').resizable({
 	minWidth: 50,
 	maxWidth: 150,
@@ -18,7 +19,7 @@ $('#rd').resizable({
 		$('#info').html('stop:'+$(this).css('width'));
 	}
 });
-}}}
+</pre>
 
 = Options =
 
