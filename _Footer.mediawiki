@@ -1,1 +1,1 @@
-My jQuery EasyUI Wiki
+<center>OStoneO's jQuery EasyUI Wiki</center>
