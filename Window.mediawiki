@@ -31,15 +31,15 @@ Many window properties can inhirit from panel,bellow is the window private prope
 |+
 ! Name !! Type !! Description !! Default 
 |-
-|| zIndex || number || Window z-index,increase from it || 9000 
+| zIndex || number || Window z-index,increase from it || 9000 
 |-
-|| draggable || boolean || Defines if window can be dragged || true 
+| draggable || boolean || Defines if window can be dragged || true 
 |-
-|| resizable || boolean || Defines if window can be resized || true 
+| resizable || boolean || Defines if window can be resized || true 
 |-
-|| shadow || boolean || If set to true,when window show the shadow will show also || true 
+| shadow || boolean || If set to true,when window show the shadow will show also || true 
 |-
-|| modal || boolean || Defines if window is a modal window || false 
+| modal || boolean || Defines if window is a modal window || false 
 |}
 
 Window override some panel properties
@@ -47,15 +47,15 @@ Window override some panel properties
 |+
 ! Name !! Type !! Description !! Default 
 |-
-|| title || string || The window title text || New Window 
+| title || string || The window title text || New Window 
 |-
-|| collapsible || boolean || Defines if to show collapsible button || true 
+| collapsible || boolean || Defines if to show collapsible button || true 
 |-
-|| minimizable || boolean || Defines if to show minimizable button || true 
+| minimizable || boolean || Defines if to show minimizable button || true 
 |-
-|| maximizable || boolean || Defines if to show maximizable button || true 
+| maximizable || boolean || Defines if to show maximizable button || true 
 |-
-|| closable || boolean || Defines if to show closable button || true 
+| closable || boolean || Defines if to show closable button || true 
 |}
 
 == Events ==
