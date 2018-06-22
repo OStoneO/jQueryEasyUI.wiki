@@ -38,26 +38,30 @@ Override defaults with $.fn.menu.defaults.
 
 == Properties ==
 {|
-!! Name !! Type !! Description !! Default !!
-|| zIndex || number || Menu z-index style,increase from it. || 110000 ||
-|| left || number || Menu left position. || 0 ||
-|| top || number || Menu top position. || 0 ||
+|+
+!! Name !! Type !! Description !! Default
+|-
+|| zIndex || number || Menu z-index style,increase from it. || 110000
+|-
+|| left || number || Menu left position. || 0
+|-
+|| top || number || Menu top position. || 0
 |}
 == Events ==
 {|
 |+
-!! Name !! Parameters !! Description !!
+!! Name !! Parameters !! Description
 |-
-|| onShow || none || Fires after menu is showed. ||
+|| onShow || none || Fires after menu is showed.
 |-
-|| onHide || none || Fires after menu is hidded. ||
+|| onHide || none || Fires after menu is hidded.
 |}
 == Methods ==
 {|
 |+
-!! Name !! Parameter !! Description !!
+!! Name !! Parameter !! Description
 |-
-|| show || pos || Show a menu on special position, pos parameter contains {left,top}. ||
+|| show || pos || Show a menu on special position, pos parameter contains {left,top}.
 |-
-|| hide || none || Hide a menu. ||
+|| hide || none || Hide a menu.
 |}
