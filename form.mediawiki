@@ -1,0 +1,71 @@
+
+= Usage =
+
+== Markup ==
+
+<pre>
+<form id="ff" method="post">
+...
+</form>
+</pre>
+
+== jQuery ==
+
+To make the form become ajax submit form
+<pre>
+$('#ff').form({
+	url:...,
+	onSubmit: function(){
+		// do some check
+		// return false to prevent submit;
+	},
+	success:function(data){
+		alert(data)
+	}
+});
+</pre>
+
+To do a submit action
+<pre>
+$('#ff').form('submit', {
+	url:...,
+	onSubmit: function(){
+		// do some check
+		// return false to prevent submit;
+	},
+	success:function(data){
+		alert(data)
+	}
+});
+</pre>
+
+= Options =
+Override defaults with $.fn.form.defaults.
+
+== Properties ==
+{|
+|+ 
+! Name !! Type !! Description !! Default 
+|-
+| url || string || The form action URL to submit. || null
+|}
+== Events ==
+{|
+|+ 
+! Name !! Parameters !! Description
+|-
+| onSubmit || none|| Fires before submit, return false to prevent submit action. 
+|-
+| success || data|| Firesk when the form submitted. 
+|}
+== Methods ==
+{|
+|+
+! Name !! Parameter !! Description
+|-
+| submit || options || The submit options, contains {url,onSubmit,success}. 
+|-
+| load || data || If data is a string type, load from remote site, otherwise load from local record(data). 
+|-
+| clear || none || Clear the form fields. 
+|}
