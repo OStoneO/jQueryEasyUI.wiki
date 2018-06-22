@@ -1,4 +1,4 @@
-# easyui form 插件
+''' easyui form 插件 '''
 
 = Usage =
 
