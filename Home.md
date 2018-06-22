@@ -1,12 +1,12 @@
 Welcome to the jQueryEasyUI wiki!
 
 #sidebar TableOfContents
-  * [[welcome Welcome]]
+  * [[Welcome]]
   * Base
-    * [[draggable Draggable]]
-    * [resizable Resizable]
+    * [[Draggable]]
+    * [[Resizable]]
   * Layout
-    * [panel Panel]
+    * [[Panel]]
     * Layout
     * Accordion
     * Tab Container
@@ -14,9 +14,9 @@ Welcome to the jQueryEasyUI wiki!
     * Link Button
     * Menu Button
     * Split Button
-  * [menu Menu]
-  * [form Form]
-  * [window Window]
+  * [[Menu]]
+  * [[Form]]
+  * [[Window]]
   * Data Grid
   * Pagination
   * Tree
