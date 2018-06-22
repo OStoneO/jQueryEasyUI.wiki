@@ -41,7 +41,7 @@ Override defaults with $.fn.menu.defaults.
 == Properties ==
 {|
 |+
-!! Name !! Type !! Description !! Default
+! Name !! Type !! Description !! Default
 |-
 || zIndex || number || Menu z-index style,increase from it. || 110000
 |-
@@ -52,7 +52,7 @@ Override defaults with $.fn.menu.defaults.
 == Events ==
 {|
 |+
-!! Name !! Parameters !! Description
+! Name !! Parameters !! Description
 |-
 || onShow || none || Fires after menu is showed.
 |-
@@ -61,7 +61,7 @@ Override defaults with $.fn.menu.defaults.
 == Methods ==
 {|
 |+
-!! Name !! Parameter !! Description
+! Name !! Parameter !! Description
 |-
 || show || pos || Show a menu on special position, pos parameter contains {left,top}.
 |-
