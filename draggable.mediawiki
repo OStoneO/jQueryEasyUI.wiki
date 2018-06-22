@@ -1,5 +1,6 @@
-#summary Enable any DOM element to be draggable
-#labels Featured
+*'''summary Enable any DOM element to be draggable '''
+
+*'''labels Featured '''
 
 = Usage =
 <code>$('#dd').draggable();</code>
